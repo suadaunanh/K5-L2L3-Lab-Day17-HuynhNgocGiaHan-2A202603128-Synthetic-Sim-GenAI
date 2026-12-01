@@ -1,0 +1,402 @@
+[
+  {
+    "file": "g1_01.png",
+    "source": "g1_s1730000.png",
+    "group": "g1",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, houses with balconies, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1730000,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g1_02.png",
+    "source": "g1_s1730002.png",
+    "group": "g1",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, houses with balconies, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1730002,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g1_03.png",
+    "source": "g1_s1730003.png",
+    "group": "g1",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, houses with balconies, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1730003,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g1_04.png",
+    "source": "g1_s1730006.png",
+    "group": "g1",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, houses with balconies, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1730006,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g2_01.png",
+    "source": "g2_s1731000.png",
+    "group": "g2",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet asphalt with reflections of street lights and headlights, cars and a bus ahead",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1731000,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g2_02.png",
+    "source": "g2_s1731003.png",
+    "group": "g2",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet asphalt with reflections of street lights and headlights, cars and a bus ahead",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1731003,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g2_03.png",
+    "source": "g2_s1731004.png",
+    "group": "g2",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet asphalt with reflections of street lights and headlights, cars and a bus ahead",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1731004,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g2_04.png",
+    "source": "g2_s1731006.png",
+    "group": "g2",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet asphalt with reflections of street lights and headlights, cars and a bus ahead",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1731006,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g2_05.png",
+    "source": "g2_s1731007.png",
+    "group": "g2",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet asphalt with reflections of street lights and headlights, cars and a bus ahead",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1731007,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g3_01.png",
+    "source": "g3_s1732000.png",
+    "group": "g3",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, narrow Vietnamese alley in daytime, parked cars along the walls, several people walking, tube houses, electric wires overhead, motorbikes",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1732000,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g3_02.png",
+    "source": "g3_s1732002.png",
+    "group": "g3",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, narrow Vietnamese alley in daytime, parked cars along the walls, several people walking, tube houses, electric wires overhead, motorbikes",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1732002,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g3_03.png",
+    "source": "g3_s1732004.png",
+    "group": "g3",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, narrow Vietnamese alley in daytime, parked cars along the walls, several people walking, tube houses, electric wires overhead, motorbikes",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1732004,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g3_04.png",
+    "source": "g3_s1732006.png",
+    "group": "g3",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, narrow Vietnamese alley in daytime, parked cars along the walls, several people walking, tube houses, electric wires overhead, motorbikes",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1732006,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g3_05.png",
+    "source": "g3_s1732007.png",
+    "group": "g3",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, narrow Vietnamese alley in daytime, parked cars along the walls, several people walking, tube houses, electric wires overhead, motorbikes",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1732007,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g4_01.png",
+    "source": "g4_s1733003.png",
+    "group": "g4",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility, gray morning",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1733003,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g4_02.png",
+    "source": "g4_s1733004.png",
+    "group": "g4",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility, gray morning",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1733004,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g4_03.png",
+    "source": "g4_s1733005.png",
+    "group": "g4",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility, gray morning",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1733005,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g4_04.png",
+    "source": "g4_s1733007.png",
+    "group": "g4",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility, gray morning",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1733007,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_01.png",
+    "source": "g5_s1734000.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734000,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_02.png",
+    "source": "g5_s1734002.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734002,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_03.png",
+    "source": "g5_s1734003.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734003,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_04.png",
+    "source": "g5_s1734004.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734004,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_05.png",
+    "source": "g5_s1734005.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734005,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_06.png",
+    "source": "g5_s1734006.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734006,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  },
+  {
+    "file": "g5_07.png",
+    "source": "g5_s1734007.png",
+    "group": "g5",
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "prompt": "realistic dashcam photo, forward-facing camera mounted on a car windshield, eye-level road view, photorealistic, natural proportions, sharp focus, crowded Vietnamese city street at rush hour, city buses, cars, pedestrians crossing, many motorbikes with riders, Ho Chi Minh City, late afternoon",
+    "negative": "cartoon, illustration, painting, 3d render, distorted body, extra limbs, deformed face, warped wheels, melted cars, duplicate objects, text, watermark, logo, aerial view, top-down view",
+    "seed": 1734007,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      1024,
+      576
+    ],
+    "device": "cuda"
+  }
+]
